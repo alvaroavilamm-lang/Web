@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f3ef;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252525;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #c9b99a;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #c9b99a;
+}
+
+
+main {
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 6px;
+}
+
+
+
+h2 {
+    color: #222222;
+    font-size: 26px;
+    margin-top: 25px;
+    border-bottom: 2px solid #c9b99a;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #a68b62;
+    font-size: 20px;
+}
+
+p {
+    font-size: 16px;
+    color: #555555;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+
+main a {
+    color: #a18150;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main a:hover {
+    color: #222222;
+    text-decoration: underline;
+}
+
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #222222;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f3ef;
+}
+
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+footer p {
+    color: #cccccc;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    main {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
